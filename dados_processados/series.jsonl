@@ -316,3 +316,4 @@
 {"id": "bcb_sgs_20662@2026-11", "fonte_id": "S04", "serie_id": "bcb_sgs_20662", "ocorrido_em": "2026-11", "valor": 354044.0, "unidade": "", "publicado_em": null, "coletado_em": "2026-12-28T16:46:25-03:00", "revisao_de": null}
 {"id": "bcb_sgs_21084@2026-10", "fonte_id": "S05", "serie_id": "bcb_sgs_21084", "ocorrido_em": "2026-10", "valor": 6.14, "unidade": "", "publicado_em": null, "coletado_em": "2026-12-28T16:46:27-03:00", "revisao_de": 6.13}
 {"id": "bcb_sgs_21084@2026-11", "fonte_id": "S05", "serie_id": "bcb_sgs_21084", "ocorrido_em": "2026-11", "valor": 6.26, "unidade": "", "publicado_em": null, "coletado_em": "2026-12-28T16:46:27-03:00", "revisao_de": null}
+{"id": "bcb_sgs_4390@2026-12", "fonte_id": "S02", "serie_id": "bcb_sgs_4390", "ocorrido_em": "2026-12", "valor": 0.97, "unidade": "", "publicado_em": null, "coletado_em": "2026-12-29T13:57:45-03:00", "revisao_de": 0.92}
